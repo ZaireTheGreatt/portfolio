@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+::selection {
+  background-color: #22c55e; /* Tailwind green-500 */
+  color: black;
+}
